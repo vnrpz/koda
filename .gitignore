@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# База даних (демо)
+*.db
+*.sqlite3
+
+# Оточення
+.env
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
