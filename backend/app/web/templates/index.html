@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KODA — облік та фінанси</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div id="login" class="login-screen">
+    <div class="login-card">
+      <div class="brand"><span class="logo">KODA</span></div>
+      <p class="tagline">Українська платформа обліку. Заміна 1С.</p>
+      <form id="login-form">
+        <input id="email" type="email" placeholder="Email" value="admin@koda.ua" required>
+        <input id="password" type="password" placeholder="Пароль" value="admin" required>
+        <button type="submit">Увійти</button>
+      </form>
+      <p class="hint">Демо-доступ: admin@koda.ua / admin</p>
+      <p id="login-error" class="error"></p>
+    </div>
+  </div>
+
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand small"><span class="logo">KODA</span></div>
+      <nav>
+        <a data-view="dashboard" class="active">Огляд</a>
+        <a data-view="documents">Документи</a>
+        <a data-view="counterparties">Контрагенти</a>
+        <a data-view="nomenclature">Номенклатура</a>
+        <a data-view="accounts">План рахунків</a>
+        <a data-view="osv">Оборотно-сальдова</a>
+        <a data-view="balance">Баланс</a>
+        <a data-view="journal">Журнал проводок</a>
+      </nav>
+      <div class="sidebar-footer">
+        <select id="company-select"></select>
+        <button id="logout">Вийти</button>
+        <span class="ver">v<span id="ver"></span></span>
+      </div>
+    </aside>
+    <main id="content"></main>
+  </div>
+
+  <span id="version-data" data-version="{{ version }}" hidden></span>
+  <script src="/static/app.js"></script>
+</body>
+</html>
